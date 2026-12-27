@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Phongphitchaya</title>
+    <meta name="description" content="Personal Portfolio Website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Phongphitchaya<span>Portfolio</span></a>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+                <li><a href="#skills"><i class="fa-solid fa-code"></i> Skills</a></li>
+                <li><a href="#works"><i class="fa-solid fa-flask"></i> Works</a></li>
+                <li><a href="#projects"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+                <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">ยินดีต้อนรับ (Welcome to My website)
+                </p>
+                <h1>I want to be a <span>Programmer</span></h1>
+                <p class="description">
+                    Hi, my name is Phongphitchaya Thaiphinit.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn">Explore My Work</a>
+                    <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="web_asset/IMG_0076.jpg" alt="Phongphitchaya Thaiphinit">
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">Profile</span>
+                <h2>เกี่ยวกับผม <span>(About Me)</span></h2>
+            </div>
+            <div class="about-card">
+                <p>สวัสดีครับ ผมชื่อพงศ์พิชญะ ไทยพินิจ เป็นนักเรียนโรงเรียนพนัสพิทยาคาร กำลังศึกษาอยู่ชั้น ม.6 (โครงการ SMTE) 
+                    และสนใจด้านเทคโนโลยี การเขียนโปรแกรม รวมถึงระบบสมองกลฝังตัวครับ</p>
+                <p>
+                    Hi, my name is Phongphitchaya Thaiphinit. I am a student from Phanatpittayakarn School,
+                    studying in Grade 12 (SMTE Program) and interested in technology, programming, and embedded systems.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">Capabilities</span>
+                <h2>ความสามารถ <span>(My Skills)</span></h2>
+            </div>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>C / C++</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-python"></i>
+                    <span>Python</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-gears"></i>
+                    <span>Arduino</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-researchgate"></i>
+                    <span>Research</span>
+                </div>
+                <div class="skill-card">
+                   <i class="fa-solid fa-people-carry-box"></i>
+                    <span>Team</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <span>Vs code</span>
+                </div>
+                
+            </div>
+        </section>
+ <section id="works" class="section">
+    <div class="section-heading">
+        <span class="eyebrow">Featured Highlights</span>
+        <h2>ผลงาน <span>(Works)</span></h2>
+    </div>
+    <div class="works-scroller">
+        <div class="project-card">
+            <div class="project-media">
+                <img src="web_asset/POSN.jpg" alt="POSN COM Camp 1" data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>POSN COM Camp 1</h3>
+                <p>เข้าร่วม (Participant)</p>
+                <span>Computer / Programming / c,c++</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-media">
+                <img src="web_asset/UTCC.jpg" alt="UTCC Digital Challenge 2025" data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>UTCC Digital Challenge 2025</h3>
+                <p>ชนะเลิศ (1st place)</p>
+                <span>Computer</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-media">
+                <img src="web_asset/ICT.jpg" alt="ICT Challenge 2025" data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>ICT Challenge 2025</h3>
+                <p>เข้าร่วม (Participant)</p>
+                <span>Computer</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-media">
+                <img src="web_asset/PYTHON.jpg" alt="Thailand Robot & Coding Challenge 2026: Python Competition 2026 " data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>Thailand Robot & Coding Challenge 2026: Python Competition 2026 </h3>
+                <p>เข้ารอบ 36 ทีมสุดท้าย (Final 36 teams)</p>
+                <span>Computer / Programming / Python</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-media">
+                <img src="web_asset/46ICT.jpg" alt="การออกแบบสร้างนวัตกรรม Student Intelligent Agriculture ระดับชั้นม.4-6 " data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>การออกแบบสร้างนวัตกรรม Student Intelligent Agriculture ระดับชั้นม.4-6 </h3>
+                <p>ชนะเลิศ (1st place)</p>
+                <span>Computer / Arduino / C,C++ / IoT</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-media">
+                <img src="web_asset/ARGI.jpg" alt="AgriNext Innovation 2026 " data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>AgriNext Innovation 2026 </h3>
+                <p>รองชนะเลิศอันดับที่ 1 (1st runner-up)</p>
+                <span>Computer / Arduino / C,C++ / IoT / Research</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-media">
+                <img src="web_asset/MIKROTIK.png" alt="MTCNA" data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>MTCNA</h3>
+                <p>เข้าร่วม (Participant)</p>
+                <span>Computer / Networking</span>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-media">
+                <img src="web_asset/KMITL.jpg" alt="K-Engineering World Tour & Competency Challenge 2026" data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>K-Engineering Workshop 2026</h3>
+                <p>เข้าร่วม (Participant — Arduino &amp; Hardware)</p>
+                <span>KMITL / Arduino / Hardware</span>
+            </div>
+        </div>
+        <a href="https://drive.google.com/file/d/13vsiT_Ns9gWyKlMCTGx9wLSmA5VU8Qlb/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-card">
+            <div class="project-media">
+                <img src="web_asset/MORE.jpg" alt="MORE" data-lightbox="true">
+            </div>
+            <div class="project-info">
+                <h3>อื่นๆ (more)</h3>
+                <p>รายการเข้าร่วมและแข่งขันอื่น ๆ</p>
+                <span>Computer / All</span>
+            </div>
+        </a>
+    </div>
+</section>
+
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">Selected Work</span>
+                <h2>โปรเจ็ค <span>(Projects)</span></h2>
+            </div>
+
+            <div class="project-container">
+                <a href="https://niccore-2.onrender.com/#dashboard" target="_blank" rel="noopener noreferrer" class="project-card">
+                    <div class="project-media">
+                        <img src="web_asset/IMG_0077.jpg" alt="NIC Core Website">
+                    </div>
+                    <div class="project-info">
+                        <h3>NIC Core website</h3>
+                        <p>Nexus Inspector Core System</p>
+                        <span>IoT / ESP32 / Web Development</span>
+                    </div>
+                </a>
+
+                <div class="project-card coming-soon">
+                    <div class="coming-soon-preview">
+                        <i class="fa-solid fa-code"></i>
+                        <h2>COMING SOON</h2>
+                        <p>โปรเจ็คในอนาคต</p>
+                    </div>
+                    <div class="project-info">
+                        <h3>โปรเจ็คในอนาคต</h3>
+                        <p>New project is under development.</p>
+                        <span>Development / Programming</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">Get in Touch</span>
+                <h2>ช่องทางการติดต่อ <span>(Contact Me)</span></h2>
+            </div>
+
+            <div class="contact-container">
+                <a href="mailto:phongphitchayathaiphinit@gmail.com" class="contact-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>phongphitchayathaiphinit@gmail.com</p>
+                </a>
+
+                <a href="https://www.facebook.com/bright.phongpitchaya"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-card">
+                <i class="fa-brands fa-facebook"></i>
+                <h3>Facebook</h3>
+                <p>Phongphitchaya B. Thaiphinit</p>
+                </a>
+                <a href="https://www.instagram.com/bright_g12/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-card">
+                <i class="fa-brands fa-instagram"></i>
+                <h3>Instagram</h3>
+                <p>@Bright_g12</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Brightlevelup. All Rights Reserved.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">&times;</button>
+        <img id="lightbox-img" src="" alt="">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
